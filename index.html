@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="app">
+    <header>
+      <div class="brand-mark">✓</div>
+      <div>
+        <p class="overline">MAKE EVERY DAY COUNT</p>
+        <h1>TaskFlow</h1>
+      </div>
+    </header>
+    <section class="summary">
+      <div><strong id="totalCount">0</strong><span>Total tasks</span></div>
+      <div><strong id="doneCount">0</strong><span>Completed</span></div>
+      <div><strong id="leftCount">0</strong><span>Remaining</span></div>
+    </section>
+    <form id="taskForm" class="add-form"><input id="taskInput" type="text" maxlength="100"
+        placeholder="What needs to get done?" autocomplete="off" required><button type="submit">+ Add task</button>
+    </form>
+    <div class="toolbar">
+      <h2>Your tasks</h2>
+      <div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter"
+          data-filter="active">Active</button><button class="filter" data-filter="completed">Done</button></div>
+    </div>
+    <ul id="taskList" class="task-list"></ul>
+    <p id="emptyState" class="empty">No tasks here yet. Add your first task above.</p>
+    <footer><span>Tasks are saved automatically in this browser.</span><button id="clearDone" class="clear-btn">Clear
+        completed</button></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
